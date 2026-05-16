@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/BrayanLuis/Documents/Ingenieria%20de%20Sistemas/ProyNB_SysTiendaMass/Sistema_TiendaMass/src/sistema_tiendamass/entidades/Cliente.java</file>
+            <file>file:/C:/Users/BrayanLuis/Documents/Ingenieria%20de%20Sistemas/ProyNB_SysTiendaMass/Sistema_TiendaMass/src/sistema_tiendamass/entidades/Empleado.java</file>
+            <file>file:/C:/Users/BrayanLuis/Documents/Ingenieria%20de%20Sistemas/ProyNB_SysTiendaMass/Sistema_TiendaMass/src/sistema_tiendamass/entidades/Producto.java</file>
+            <file>file:/C:/Users/BrayanLuis/Documents/Ingenieria%20de%20Sistemas/ProyNB_SysTiendaMass/Sistema_TiendaMass/src/sistema_tiendamass/entidades/Categoria.java</file>
+            <file>file:/C:/Users/BrayanLuis/Documents/Ingenieria%20de%20Sistemas/ProyNB_SysTiendaMass/Sistema_TiendaMass/src/sistema_tiendamass/entidades/DetalleVenta.java</file>
+            <file>file:/C:/Users/BrayanLuis/Documents/Ingenieria%20de%20Sistemas/ProyNB_SysTiendaMass/Sistema_TiendaMass/src/sistema_tiendamass/clasesAbstractas/Persona.java</file>
+            <file>file:/C:/Users/BrayanLuis/Documents/Ingenieria%20de%20Sistemas/ProyNB_SysTiendaMass/Sistema_TiendaMass/src/sistema_tiendamass/entidades/Venta.java</file>
+            <file>file:/C:/Users/BrayanLuis/Documents/Ingenieria%20de%20Sistemas/ProyNB_SysTiendaMass/Sistema_TiendaMass/src/sistema_tiendamass/entidades/Usuario.java</file>
+            <file>file:/C:/Users/BrayanLuis/Documents/Ingenieria%20de%20Sistemas/ProyNB_SysTiendaMass/Sistema_TiendaMass/src/sistema_tiendamass/entidades/Rol.java</file>
+            <file>file:/C:/Users/BrayanLuis/Documents/Ingenieria%20de%20Sistemas/ProyNB_SysTiendaMass/Sistema_TiendaMass/src/interfaces/InterfaceCliente.java</file>
+            <file>file:/C:/Users/BrayanLuis/Documents/Ingenieria%20de%20Sistemas/ProyNB_SysTiendaMass/Sistema_TiendaMass/src/Dao/ClienteDaoImpl.java</file>
+            <file>file:/C:/Users/BrayanLuis/Documents/Ingenieria%20de%20Sistemas/ProyNB_SysTiendaMass/Sistema_TiendaMass/src/conexion/SQLCnn.java</file>
+            <file>file:/C:/Users/BrayanLuis/Documents/Ingenieria%20de%20Sistemas/ProyNB_SysTiendaMass/Sistema_TiendaMass/src/guis/Principal.java</file>
+        </group>
+    </open-files>
+</project-private>
